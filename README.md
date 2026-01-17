@@ -1,2 +1,2 @@
-# new
-meu primeiro repositorio
+# New
+Meu primeiro repositório Git e GitHub
